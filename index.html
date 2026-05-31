@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Shop premium gadgets, smartphones, laptops, audio gear, and tech accessories at BOSCO GADGETS. Sleek design, unbeatable deals.">
+    <meta name="keywords" content="BOSCO GADGETS, gadgets, tech store, buy smartphones, laptops, earpieces, accessories, electronics, digital store">
+    <meta name="author" content="BOSCO GADGETS">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BOSCO GADGETS | Premium Tech Store">
+    <meta property="og:description" content="Elevate your digital lifestyle with premium gadgets, sleek minimalist design, and seamless shopping.">
+    <meta property="og:site_name" content="BOSCO GADGETS">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?q=80&w=1200&auto=format&fit=crop">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BOSCO GADGETS | Premium Tech">
+    <meta name="twitter:description" content="Elevate your digital lifestyle with premium gadgets, sleek minimalist design, and seamless shopping.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?q=80&w=1200&auto=format&fit=crop">
+
+    <title>BOSCO GADGETS | Premium Tech</title>
+    
+    <!-- Dynamic SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='%233b82f6' d='M416 48v416c0 26.5-21.5 48-48 48H144c-26.5 0-48-21.5-48-48V48C96 21.5 117.5 0 144 0h224c26.5 0 48 21.5 48 48zm96 58v31.6c0 8.5-7.2 15.5-16 16.5L464 157v51l32 2.9c8.8 1 16 8 16 16.5V259c0 8.5-7.2 15.5-16 16.5l-32 2.9v51l32 2.9c8.8 1 16 8 16 16.5V380c0 8.5-7.2 15.5-16 16.5l-32 2.9v21.6c0 13.3-10.7 24-24 24h-24v-312h24c13.3 0 24 10.7 24 24zM16 106h24v312H16c-13.3 0-24-10.7-24-24V362.4c0-8.5 7.2-15.5 16-16.5L40 343v-51l-32-2.9C-.8 288.1-8 281.1-8 272.6V241c0-8.5 7.2-15.5 16-16.5L40 221.6v-51l-32-2.9C-.8 166.7-8 159.7-8 151.2V120c0-13.3 10.7-24 24-24zM160 128v64c0 17.7 14.3 32 32 32h128c17.7 0 32-14.3 32-32v-64c0-17.7-14.3-32-32-32H192c-17.7 0-32 14.3-32 32zm32 32h128v-32H192v32zm-32 96v64c0 17.7 14.3 32 32 32h128c17.7 0 32-14.3 32-32v-64c0-17.7-14.3-32-32-32H192c-17.7 0-32 14.3-32 32zm32 32h128v-32H192v32z'/%3E%3C/svg%3E">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        bosco: { dark: '#0f172a', card: '#1e293b', accent: '#3b82f6', accentHover: '#2563eb' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        ::-webkit-scrollbar { width: 8px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #1e293b; }
+        ::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 4px; }
+        .glass { background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass border-b border-gray-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2 cursor-pointer select-none focus:outline-none focus:ring-2 focus:ring-bosco-accent rounded p-1" tabindex="0" onclick="handleLogoClick()" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); handleLogoClick(); }">
+                    <i class="fa-solid fa-microchip text-bosco-accent text-2xl"></i>
+                    <span class="font-extrabold text-xl tracking-tight">BOSCO<span class="text-bosco-accent">GADGETS</span></span>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <button onclick="toggleCart()" class="relative text-white hover:text-bosco-accent transition focus:outline-none focus:ring-2 focus:ring-bosco-accent rounded p-1">
+                        <i class="fa-solid fa-cart-shopping text-2xl"></i>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-bosco-accent text-white text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center reveal-header">
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+            Elevate Your <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-bosco-accent to-purple-500">Digital Lifestyle</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10">
+            Premium gadgets, sleek minimalist design, and seamless shopping. Because your tech should look as good as it performs.
+        </p>
+        <button onclick="document.getElementById('products').scrollIntoView()" class="bg-bosco-accent hover:bg-bosco-accentHover text-white px-8 py-3 rounded-full font-semibold transition shadow-[0_0_15px_rgba(59,130,246,0.5)] focus:outline-none focus:ring-2 focus:ring-white">
+            Shop the Collection <i class="fa-solid fa-arrow-down ml-2"></i>
+        </button>
+    </header>
+
+    <main id="products" class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 w-full">
+        <div class="mb-6 reveal-item">
+            <h2 class="text-3xl font-bold mb-2">Featured Tech</h2>
+            <div class="text-gray-400 text-sm"><i class="fa-solid fa-tags text-bosco-accent mr-1"></i> Request pricing on checkout</div>
+        </div>
+
+        <!-- Sticky Search & Filter Bar -->
+        <div class="sticky top-20 z-40 bg-[#0f172a]/95 backdrop-blur-md pt-4 pb-4 -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 border-b border-gray-800/80 mb-8 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.5)]">
+            <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
+                <div id="category-filters" class="flex gap-3 overflow-x-auto hide-scrollbar w-full lg:w-auto flex-grow pb-1"></div>
+                <div class="relative w-full lg:w-80 flex-shrink-0">
+                    <input type="text" id="search-input" oninput="handleSearch(this.value)" placeholder="Search gadgets, brands, tags..." class="w-full bg-gray-900 border border-gray-700 rounded-xl pl-10 pr-4 py-2.5 text-white focus:border-bosco-accent focus:outline-none transition-colors">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div id="product-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"></div>
+    </main>
+
+    <footer class="border-t border-gray-800 mt-12 py-8 text-center text-gray-500 text-sm">
+        <p>&copy; <span id="current-year"></span> BOSCO GADGETS. All rights reserved.</p>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="fixed inset-y-0 right-0 w-full md:w-[400px] glass z-[60] transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col">
+        <div class="p-6 border-b border-gray-700 flex justify-between items-center">
+            <h3 class="text-xl font-bold"><i class="fa-solid fa-cart-shopping mr-2"></i> Your Cart</h3>
+            <button onclick="toggleCart()" class="text-gray-400 hover:text-white transition focus:outline-none focus:ring-2 focus:ring-white rounded p-1"><i class="fa-solid fa-xmark text-2xl"></i></button>
+        </div>
+        <div id="cart-items" class="flex-grow overflow-y-auto p-6 space-y-4">
+            <div class="text-center text-gray-500 mt-10">Your cart is empty</div>
+        </div>
+        <div class="p-6 border-t border-gray-700 bg-bosco-dark">
+            <div class="flex justify-between items-center mb-6">
+                <span class="text-gray-400 font-medium">Pricing discussed on WhatsApp</span>
+            </div>
+            <button onclick="checkoutWhatsApp()" class="w-full bg-[#25D366] hover:bg-[#1DA851] text-white font-bold py-4 rounded-xl transition flex justify-center items-center gap-2 focus:outline-none focus:ring-4 focus:ring-[#25D366]/50">
+                <i class="fa-brands fa-whatsapp text-xl"></i> Checkout via WhatsApp
+            </button>
+            <p class="text-xs text-center text-gray-500 mt-3">Final pricing confirmed on WhatsApp</p>
+        </div>
+    </div>
+
+    <!-- Custom Alert Modal -->
+    <div id="custom-alert" class="fixed inset-0 bg-black/80 z-[100] hidden items-center justify-center backdrop-blur-sm p-4">
+        <div class="glass p-6 rounded-2xl w-full max-w-sm text-center shadow-2xl border border-gray-700">
+            <div id="alert-icon" class="text-red-500 text-5xl mb-4"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <h3 id="alert-message" class="text-lg font-medium mb-6 text-gray-200"></h3>
+            <button onclick="closeCustomAlert()" class="w-full bg-gray-800 hover:bg-gray-700 text-white py-3 rounded-lg font-bold transition focus:outline-none focus:ring-2 focus:ring-white">OK</button>
+        </div>
+    </div>
+
+    <!-- Custom Confirm Delete Modal -->
+    <div id="custom-confirm" class="fixed inset-0 bg-black/80 z-[100] hidden items-center justify-center backdrop-blur-sm p-4">
+        <div class="glass p-6 rounded-2xl w-full max-w-sm text-center shadow-2xl border border-red-900/50">
+            <div class="text-red-500 text-5xl mb-4"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <h3 class="text-xl font-bold mb-2">Delete Gadget?</h3>
+            <p class="text-gray-400 text-sm mb-6">This action cannot be undone. The item will be permanently removed from the store.</p>
+            <div class="flex gap-3">
+                <button onclick="cancelDelete()" class="flex-1 bg-transparent border border-gray-600 text-gray-300 py-3 rounded-lg hover:bg-gray-800 transition focus:outline-none focus:ring-2 focus:ring-gray-400">Cancel</button>
+                <button onclick="confirmDelete()" class="flex-1 bg-red-600 hover:bg-red-500 text-white font-bold py-3 rounded-lg transition focus:outline-none focus:ring-2 focus:ring-red-400">Delete It</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Login Modal -->
+    <div id="admin-login-modal" class="fixed inset-0 bg-black/80 z-[70] hidden items-center justify-center backdrop-blur-sm p-4">
+        <div class="glass p-8 rounded-2xl w-full max-w-md shadow-2xl border border-bosco-accent/30">
+            <h3 class="text-2xl font-bold mb-6 text-center"><i class="fa-solid fa-lock text-bosco-accent mr-2"></i> Admin Access</h3>
+            <div class="mb-4">
+                <label class="block text-sm text-gray-400 mb-2">Master Password</label>
+                <input type="password" id="admin-password" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-bosco-accent" placeholder="************">
+            </div>
+            <button onclick="loginAdmin()" class="w-full bg-bosco-accent text-white py-3 rounded-lg font-bold hover:bg-bosco-accentHover transition mb-4 focus:outline-none focus:ring-2 focus:ring-white">Authenticate</button>
+            <button onclick="closeAdminLogin()" class="w-full bg-transparent border border-gray-600 text-gray-300 py-3 rounded-lg hover:bg-gray-800 transition focus:outline-none focus:ring-2 focus:ring-white">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="fixed inset-0 bg-bosco-dark z-[80] hidden overflow-y-auto">
+        <div class="max-w-5xl mx-auto p-6">
+            <div class="flex justify-between items-center border-b border-gray-800 pb-6 mb-8 mt-4">
+                <h2 class="text-3xl font-bold"><i class="fa-solid fa-shield-halved text-bosco-accent mr-2"></i> Admin Dashboard</h2>
+                <button onclick="closeAdminDashboard()" class="bg-gray-800 hover:bg-gray-700 px-4 py-2 rounded-lg transition focus:outline-none focus:ring-2 focus:ring-white"><i class="fa-solid fa-arrow-right-from-bracket mr-2"></i> Exit</button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Add Product Form -->
+                <div class="lg:col-span-1 glass p-6 rounded-2xl h-fit border border-gray-700">
+                    <h3 class="text-xl font-bold mb-4">Add New Gadget</h3>
+                    <form id="add-product-form" onsubmit="handleAddProduct(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm text-gray-400 mb-1">Product Name</label>
+                            <input type="text" id="add-name" required class="w-full bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 text-white focus:border-bosco-accent focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm text-gray-400 mb-1">Category</label>
+                            <select id="add-category" required class="w-full bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 text-white focus:border-bosco-accent focus:outline-none appearance-none">
+                                <option value="" disabled selected>Select a category...</option>
+                                <option value=" Phones"> Phones</option>
+                                <option value=" Audio Accessories"> Audio Accessories</option>
+                                <option value=" Power Solutions"> Power Solutions</option>
+                                <option value=" Storage Devices"> Storage Devices</option>
+                                <option value=" Tablets"> Tablets</option>
+                                <option value=" Portable Gadgets"> Portable Gadgets</option>
+                                <option value=" Personal Care"> Personal Care</option>
+                                <option value=" Phone Repair Parts"> Phone Repair Parts</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm text-gray-400 mb-1">Search Keywords</label>
+                            <input type="text" id="add-keywords" placeholder="e.g. cheap, samsung, durable" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 text-white focus:border-bosco-accent focus:outline-none">
+                            <p class="text-xs text-gray-500 mt-1">Comma-separated hidden tags to help local search.</p>
+                        </div>
+                        <div>
+                            <label class="block text-sm text-gray-400 mb-1">Product Image</label>
+                            <input type="file" id="add-image-file" accept="image/*" required class="w-full bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 text-white focus:border-bosco-accent focus:outline-none file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-bosco-accent file:text-white hover:file:bg-bosco-accentHover cursor-pointer">
+                            <p class="text-xs text-gray-500 mt-1">Free limit: 800kb max per image.</p>
+                        </div>
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-500 text-white font-bold py-3 rounded-lg transition mt-4 focus:outline-none focus:ring-2 focus:ring-white">
+                            <i class="fa-solid fa-plus mr-2"></i> Add Product
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Manage Products -->
+                <div class="lg:col-span-2 glass p-6 rounded-2xl border border-gray-700">
+                    <h3 class="text-xl font-bold mb-4">Manage Inventory</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="border-b border-gray-700 text-gray-400 text-sm">
+                                    <th class="pb-3 font-medium">Product</th>
+                                    <th class="pb-3 font-medium">Category</th>
+                                    <th class="pb-3 font-medium text-right">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-product-list" class="divide-y divide-gray-800"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 glass p-6 rounded-2xl border border-gray-700">
+                <h3 class="text-xl font-bold mb-4"><i class="fa-solid fa-gear text-bosco-accent mr-2"></i> Admin Settings</h3>
+                <form id="change-password-form" onsubmit="handleChangePassword(event)" class="flex flex-col sm:flex-row gap-4 items-end">
+                    <div class="flex-grow w-full">
+                        <label class="block text-sm text-gray-400 mb-1">Update Master Password</label>
+                        <input type="password" id="new-password" required placeholder="Enter new password" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 text-white focus:border-bosco-accent focus:outline-none">
+                    </div>
+                    <button type="submit" class="w-full sm:w-auto bg-yellow-600 hover:bg-yellow-500 text-white font-bold py-2.5 px-6 rounded-lg transition focus:outline-none focus:ring-2 focus:ring-white">
+                        Update Password
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-overlay" onclick="toggleCart()" class="fixed inset-0 bg-black bg-opacity-50 z-[55] hidden backdrop-blur-sm transition-opacity"></div>
+
+    <div id="image-viewer" class="fixed inset-0 z-[100] hidden bg-black/95 backdrop-blur-md flex items-center justify-center">
+        <button onclick="closeImageViewer()" class="absolute top-6 right-6 text-white hover:text-gray-300 transition p-2 focus:outline-none focus:ring-2 focus:ring-white rounded">
+            <i class="fa-solid fa-xmark text-4xl"></i>
+        </button>
+        <button onclick="navigateImage(-1)" class="absolute left-2 sm:left-10 text-white hover:text-gray-300 transition p-4 focus:outline-none focus:ring-2 focus:ring-white rounded">
+            <i class="fa-solid fa-chevron-left text-4xl"></i>
+        </button>
+        <img id="viewer-img" src="" class="max-w-[85vw] max-h-[80vh] object-contain rounded-lg shadow-2xl">
+        <button onclick="navigateImage(1)" class="absolute right-2 sm:right-10 text-white hover:text-gray-300 transition p-4 focus:outline-none focus:ring-2 focus:ring-white rounded">
+            <i class="fa-solid fa-chevron-right text-4xl"></i>
+        </button>
+        <div id="viewer-title" class="absolute bottom-10 text-white text-xl font-semibold tracking-wide px-4 text-center"></div>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, deleteDoc, doc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // YOUR EXACT FIREBASE CONFIGURATION
+        const firebaseConfig = {
+            apiKey: "AIzaSyDRiJZRLqMjT1VpXF7JhgoYNwQ29ZvNLEU",
+            authDomain: "bosco-gadget.firebaseapp.com",
+            projectId: "bosco-gadget",
+            storageBucket: "bosco-gadget.firebasestorage.app",
+            messagingSenderId: "774337862123",
+            appId: "1:774337862123:web:7e566a3829a55e849861ae",
+            measurementId: "G-91ZPYDD3KE"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        // --- STATE & DATA ---
+        let products = [];
+        let cart = [];
+        const WHATSAPP_NUMBER = "2349074791743";
+        let currentViewIndex = 0; 
+        let activeCategory = 'All'; 
+        let searchQuery = '';
+        let productToDeleteId = null;
+
+        // The specific categories requested
+        const CATEGORY_LIST = [
+            'All',
+            'Phones',
+            'Audio Accessories',
+            'Power Solutions',
+            'Storage Devices',
+            'Tablets',
+            'Portable Gadgets',
+            'Personal Care',
+            'Phone Repair Parts'
+        ];
+
+        // --- AUTHENTICATION ---
+        const initAuth = async () => {
+            try {
+                await signInAnonymously(auth);
+            } catch (err) {
+                console.error("Auth Error, falling back:", err);
+                setupRealtimeListener();
+            }
+        };
+
+        onAuthStateChanged(auth, (user) => {
+            if (user) setupRealtimeListener();
+        });
+
+        // --- DATABASE REALTIME SYNC ---
+        function setupRealtimeListener() {
+            const productsRef = collection(db, 'store_products');
+            onSnapshot(productsRef, (snapshot) => {
+                products = [];
+                snapshot.forEach((doc) => {
+                    products.push({ id: doc.id, ...doc.data() });
+                });
+                
+                products.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                
+                window.renderCategories();
+                window.renderProducts();
+                if(!document.getElementById('admin-dashboard').classList.contains('hidden')) {
+                    window.renderAdminProducts();
+                }
+            }, (error) => {
+                console.error("Firestore Error:", error);
+            });
+        }
+
+        // --- GLOBAL UI CONTROLS ---
+        let logoClickCount = 0;
+        let logoClickTimer;
+
+        window.handleLogoClick = function() {
+            logoClickCount++;
+            clearTimeout(logoClickTimer);
+            if (logoClickCount === 1) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            logoClickTimer = setTimeout(() => {
+                logoClickCount = 0;
+            }, 1500);
+
+            if (logoClickCount >= 5) {
+                window.openAdminLogin();
+                logoClickCount = 0;
+            }
+        }
+
+        window.showCustomAlert = function(message, isError = true) {
+            const alertModal = document.getElementById('custom-alert');
+            const alertMessage = document.getElementById('alert-message');
+            const alertIcon = document.getElementById('alert-icon');
+            
+            alertMessage.innerText = message;
+            if(isError) {
+                alertIcon.className = "text-red-500 text-5xl mb-4";
+                alertIcon.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i>';
+            } else {
+                alertIcon.className = "text-green-500 text-5xl mb-4";
+                alertIcon.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
+            }
+            alertModal.classList.remove('hidden');
+            alertModal.classList.add('flex');
+        }
+
+        window.closeCustomAlert = function() {
+            document.getElementById('custom-alert').classList.add('hidden');
+            document.getElementById('custom-alert').classList.remove('flex');
+        }
+
+        window.renderCategories = function() {
+            const container = document.getElementById('category-filters');
+            if (!container) return; 
+            
+            container.innerHTML = CATEGORY_LIST.map(cat => `
+                <button onclick="filterByCategory('${cat}')" 
+                    class="whitespace-nowrap px-5 py-2 rounded-full text-sm font-semibold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-bosco-accent ${activeCategory === cat ? 'bg-bosco-accent text-white shadow-[0_0_10px_rgba(59,130,246,0.5)]' : 'bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-white border border-gray-700'}">
+                    ${cat}
+                </button>
+            `).join('');
+        }
+
+        window.filterByCategory = function(category) {
+            activeCategory = category;
+            window.renderCategories();
+            window.renderProducts();
+        }
+
+        window.handleSearch = function(query) {
+            searchQuery = query.toLowerCase();
+            window.renderProducts();
+        }
+
+        window.renderProducts = function() {
+            const container = document.getElementById('product-container');
+            if (!container) return;
+
+            container.innerHTML = '';
+            
+            // Filter by Category AND Search Query (including invisible keywords)
+            const filteredProducts = products.filter(p => {
+                const matchesCategory = activeCategory === 'All' || (p.category || 'Uncategorized') === activeCategory;
+                const searchLower = searchQuery.toLowerCase();
+                const matchesSearch = p.name.toLowerCase().includes(searchLower) || 
+                                      (p.category || '').toLowerCase().includes(searchLower) ||
+                                      (p.keywords || '').toLowerCase().includes(searchLower);
+                return matchesCategory && matchesSearch;
+            });
+
+            if(filteredProducts.length === 0) {
+                container.innerHTML = `<div class="col-span-full text-center py-20 text-gray-500">No gadgets found. Upload some from the Admin Panel!</div>`;
+                return;
+            }
+
+            filteredProducts.forEach(product => {
+                const card = document.createElement('div');
+                card.className = "bg-bosco-card rounded-2xl overflow-hidden border border-gray-800 hover:border-bosco-accent transition-all duration-300 group flex flex-col shadow-lg";
+                card.innerHTML = `
+                    <div class="relative h-64 overflow-hidden bg-gray-900 cursor-pointer focus:outline-none focus:ring-4 focus:ring-bosco-accent" tabindex="0" onclick="openImageViewer('${product.id}')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openImageViewer('${product.id}'); }">
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/1e293b/3b82f6?text=No+Image'">
+                        <div class="absolute top-3 left-3 bg-black/80 backdrop-blur-sm text-xs font-bold px-3 py-1.5 rounded-full border border-white/10 text-gray-200 shadow-md">
+                            ${product.category || 'Uncategorized'}
+                        </div>
+                        <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <i class="fa-solid fa-expand text-white text-3xl shadow-sm"></i>
+                        </div>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <h3 class="text-lg font-semibold text-white mb-4 truncate" title="${product.name}">${product.name}</h3>
+                        <button onclick="addToCart('${product.id}')" class="w-full bg-gray-800 hover:bg-bosco-accent text-white py-2.5 rounded-xl font-medium transition-colors flex justify-center items-center gap-2 mt-auto focus:outline-none focus:ring-2 focus:ring-white">
+                            <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // --- CART & MODALS LOGIC ---
+        window.toggleCart = function() {
+            const sidebar = document.getElementById('cart-sidebar');
+            const overlay = document.getElementById('cart-overlay');
+            if (!sidebar || !overlay) return;
+            
+            if (sidebar.classList.contains('translate-x-full')) {
+                sidebar.classList.remove('translate-x-full');
+                overlay.classList.remove('hidden');
+                window.updateCartUI();
+            } else {
+                sidebar.classList.add('translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+
+        window.addToCart = function(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const existingItem = cart.find(item => item.id === productId);
+            if (existingItem) existingItem.quantity += 1;
+            else cart.push({ ...product, quantity: 1 });
+            
+            window.updateCartUI();
+            
+            const cartIcon = document.querySelector('.fa-cart-shopping')?.parentElement;
+            if (cartIcon) {
+                cartIcon.classList.add('animate-bounce');
+                setTimeout(() => cartIcon.classList.remove('animate-bounce'), 1000);
+            }
+        }
+
+        window.updateQuantity = function(productId, delta) {
+            const itemIndex = cart.findIndex(item => item.id === productId);
+            if (itemIndex > -1) {
+                cart[itemIndex].quantity += delta;
+                if (cart[itemIndex].quantity <= 0) cart.splice(itemIndex, 1);
+                window.updateCartUI();
+            }
+        }
+
+        window.updateCartUI = function() {
+            const cartContainer = document.getElementById('cart-items');
+            const countBadge = document.getElementById('cart-count');
+            if (!cartContainer || !countBadge) return;
+
+            countBadge.innerText = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartContainer.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartContainer.innerHTML = `<div class="text-center text-gray-500 mt-10"><i class="fa-solid fa-basket-shopping text-4xl mb-3 opacity-50"></i><br>Your cart is empty</div>`;
+                return;
+            }
+
+            cart.forEach(item => {
+                const itemEl = document.createElement('div');
+                itemEl.className = "flex items-center gap-4 bg-gray-800/50 p-3 rounded-xl border border-gray-700/50";
+                itemEl.innerHTML = `
+                    <img src="${item.image}" class="w-16 h-16 object-cover rounded-lg bg-gray-900" alt="${item.name}">
+                    <div class="flex-grow">
+                        <h4 class="text-sm font-semibold text-white line-clamp-1">${item.name}</h4>
+                        <div class="flex items-center gap-3 mt-2">
+                            <button onclick="updateQuantity('${item.id}', -1)" class="w-6 h-6 bg-gray-700 rounded-full flex items-center justify-center hover:bg-gray-600 focus:outline-none focus:ring-1 focus:ring-white">-</button>
+                            <span class="text-sm">${item.quantity}</span>
+                            <button onclick="updateQuantity('${item.id}', 1)" class="w-6 h-6 bg-gray-700 rounded-full flex items-center justify-center hover:bg-gray-600 focus:outline-none focus:ring-1 focus:ring-white">+</button>
+                        </div>
+                    </div>
+                `;
+                cartContainer.appendChild(itemEl);
+            });
+        }
+
+        window.checkoutWhatsApp = function() {
+            if (cart.length === 0) {
+                window.showCustomAlert("Your cart is empty! Add some gadgets first.");
+                return;
+            }
+            let message = `*NEW ORDER - BOSCO GADGETS*\n\nHello, I am interested in purchasing the following items:\n\n`;
+            cart.forEach((item, index) => {
+                message += `${index + 1}. *${item.name}* (Qty: ${item.quantity})\n`;
+            });
+            message += `\nPlease confirm availability and current pricing.`;
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+            
+            setTimeout(() => window.location.reload(), 1000);
+        }
+
+        window.openImageViewer = function(id) {
+            currentViewIndex = products.findIndex(p => p.id === id);
+            if (currentViewIndex === -1) return;
+            window.updateViewerImage();
+            document.getElementById('image-viewer').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        window.closeImageViewer = function() {
+            document.getElementById('image-viewer').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        window.navigateImage = function(direction) {
+            currentViewIndex += direction;
+            if (currentViewIndex < 0) currentViewIndex = products.length - 1;
+            if (currentViewIndex >= products.length) currentViewIndex = 0;
+            window.updateViewerImage();
+        }
+
+        window.updateViewerImage = function() {
+            const product = products[currentViewIndex];
+            const viewerImg = document.getElementById('viewer-img');
+            const viewerTitle = document.getElementById('viewer-title');
+            if (viewerImg && viewerTitle && product) {
+                viewerImg.src = product.image;
+                viewerTitle.innerText = product.name;
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const viewer = document.getElementById('image-viewer');
+                if (viewer && !viewer.classList.contains('hidden')) window.closeImageViewer();
+                const alertModal = document.getElementById('custom-alert');
+                if (alertModal && !alertModal.classList.contains('hidden')) window.closeCustomAlert();
+                const confirmModal = document.getElementById('custom-confirm');
+                if (confirmModal && !confirmModal.classList.contains('hidden')) window.cancelDelete();
+                const cartSidebar = document.getElementById('cart-sidebar');
+                if (cartSidebar && !cartSidebar.classList.contains('translate-x-full')) window.toggleCart();
+                const adminLogin = document.getElementById('admin-login-modal');
+                if (adminLogin && !adminLogin.classList.contains('hidden')) window.closeAdminLogin();
+                const adminDash = document.getElementById('admin-dashboard');
+                if (adminDash && !adminDash.classList.contains('hidden')) window.closeAdminDashboard();
+            }
+
+            const viewer = document.getElementById('image-viewer');
+            if (viewer && !viewer.classList.contains('hidden')) {
+                if (e.key === 'ArrowRight') window.navigateImage(1);
+                if (e.key === 'ArrowLeft') window.navigateImage(-1);
+            }
+        });
+
+        // --- ADMIN LOGIC & UPLOADS ---
+        const ADMIN_PASS_KEY = 'bosco_admin_password';
+        window.getAdminPassword = () => localStorage.getItem(ADMIN_PASS_KEY) || '1234';
+
+        window.openAdminLogin = function() {
+            const modal = document.getElementById('admin-login-modal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+        
+        window.closeAdminLogin = function() {
+            const modal = document.getElementById('admin-login-modal');
+            const pwdInput = document.getElementById('admin-password');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                if (pwdInput) pwdInput.value = '';
+            }
+        }
+
+        window.loginAdmin = function() {
+            const pwdInput = document.getElementById('admin-password');
+            if (!pwdInput) return;
+            if (pwdInput.value === window.getAdminPassword()) { 
+                window.closeAdminLogin();
+                document.getElementById('admin-dashboard').classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+                window.renderAdminProducts();
+            } else {
+                window.showCustomAlert("Incorrect password. Access denied.");
+                pwdInput.value = ''; 
+            }
+        }
+
+        window.handleChangePassword = function(e) {
+            e.preventDefault();
+            const newPwd = document.getElementById('new-password').value;
+            localStorage.setItem(ADMIN_PASS_KEY, newPwd);
+            window.showCustomAlert("Master password updated successfully!", false);
+            e.target.reset();
+        }
+
+        window.closeAdminDashboard = function() {
+            document.getElementById('admin-dashboard').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        window.renderAdminProducts = function() {
+            const list = document.getElementById('admin-product-list');
+            if (!list) return;
+            list.innerHTML = '';
+            
+            products.forEach(product => {
+                const tr = document.createElement('tr');
+                tr.className = "border-b border-gray-800 hover:bg-gray-800/30 transition";
+                tr.innerHTML = `
+                    <td class="py-3 px-2 flex items-center gap-3">
+                        <img src="${product.image}" class="w-10 h-10 rounded object-cover">
+                        <span class="text-sm font-medium truncate max-w-[150px] sm:max-w-[250px]">${product.name}</span>
+                    </td>
+                    <td class="py-3 px-2 text-sm text-gray-400">
+                        <span class="bg-gray-800 px-2 py-1 rounded text-xs">${product.category || 'None'}</span>
+                    </td>
+                    <td class="py-3 px-2 text-right">
+                        <button onclick="deleteProduct('${product.id}')" class="text-red-500 hover:text-red-400 p-2 transition focus:outline-none focus:ring-2 focus:ring-red-500 rounded">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </td>
+                `;
+                list.appendChild(tr);
+            });
+        }
+
+        window.handleAddProduct = async function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('add-name').value;
+            const category = document.getElementById('add-category').value;
+            const keywords = document.getElementById('add-keywords').value; // Local Search Keywords
+            const fileInput = document.getElementById('add-image-file');
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+
+            if (fileInput.files && fileInput.files[0]) {
+                const file = fileInput.files[0];
+                
+                // Safety limit for Firestore text documents
+                if(file.size > 800000) { 
+                    window.showCustomAlert("Image is too large! Please choose an image under 800kb.");
+                    return;
+                }
+
+                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-2"></i> Uploading...';
+                submitBtn.disabled = true;
+
+                const reader = new FileReader();
+                reader.onload = async function(event) {
+                    const base64Image = event.target.result;
+                    
+                    const newProduct = { 
+                        name: name, 
+                        category: category, 
+                        keywords: keywords, 
+                        image: base64Image, 
+                        createdAt: Date.now() 
+                    };
+
+                    try {
+                        const uploadPromise = addDoc(collection(db, 'store_products'), newProduct);
+                        const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 15000));
+
+                        await Promise.race([uploadPromise, timeoutPromise]);
+                        
+                        document.getElementById('add-product-form').reset();
+                        window.showCustomAlert("Product added successfully!", false);
+                    } catch (error) {
+                        console.error("Upload error:", error);
+                        if(error.message === 'timeout') {
+                             window.showCustomAlert("Upload timed out. Check your internet connection or use a smaller image.");
+                        } else {
+                             window.showCustomAlert("Database rejected the upload. Please verify your Firebase Rules are set to 'allow read, write: if true;'");
+                        }
+                    } finally {
+                        submitBtn.innerHTML = '<i class="fa-solid fa-plus mr-2"></i> Add Product';
+                        submitBtn.disabled = false;
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        window.deleteProduct = function(id) {
+            productToDeleteId = id;
+            const confirmModal = document.getElementById('custom-confirm');
+            if (confirmModal) {
+                confirmModal.classList.remove('hidden');
+                confirmModal.classList.add('flex');
+            }
+        }
+
+        window.cancelDelete = function() {
+            productToDeleteId = null;
+            const confirmModal = document.getElementById('custom-confirm');
+            if (confirmModal) {
+                confirmModal.classList.add('hidden');
+                confirmModal.classList.remove('flex');
+            }
+        }
+
+        window.confirmDelete = async function() {
+            if (!productToDeleteId) return;
+            const id = productToDeleteId;
+            window.cancelDelete();
+
+            try {
+                await deleteDoc(doc(db, 'store_products', id));
+                cart = cart.filter(item => item.id !== id);
+                window.updateCartUI();
+            } catch (error) {
+                console.error("Delete error:", error);
+                window.showCustomAlert("Error deleting product. Please verify your Firebase Rules.");
+            }
+        }
+
+        // --- INIT ---
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            window.renderCategories();
+            
+            // Allow ScrollReveal only if library is loaded properly
+            if (typeof ScrollReveal !== 'undefined') {
+                 ScrollReveal().reveal('.reveal-header', { distance: '40px', duration: 1000, opacity: 0, origin: 'bottom' });
+            }
+            initAuth();
+        });
+    </script>
+</body>
+</html>
